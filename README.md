@@ -1,6 +1,6 @@
 # PhonePe_Pulse_PowerBI_Dashboard
 
-• Data Visualization: Microsoft Power BI Desktop & Power BI Service
+• Data Visualization: Microsoft Power BI Desktop
 
 • Data Modeling & Calculations: DAX (Time Intelligence, Dynamic Metric Switching, CAGR, YoY Growth)
 
