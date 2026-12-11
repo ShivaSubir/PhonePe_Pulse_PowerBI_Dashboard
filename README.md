@@ -1,4 +1,4 @@
-# PhonePe_Pulse_PowerBI_Dashboard
+# PhonePe_Pulse_PowerBI_Dashboard_Internship_Project
 
 • Data Visualization: Microsoft Power BI Desktop
 
